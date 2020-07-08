@@ -6,9 +6,10 @@
 - [ ] data saved to local storage for now (perhaps firebase for auth/storage down the road)
 - [ ] Minimal/no styling for now.
 - [ ] Sign off on remaining admin/team decisions.
+    - [ ] Repo readme organized/updated with github flow / project info.
     - [ ] CSS in JS
-    - [ ] High level team goal
-    - [ ] Final MVP
+    - [ ] What is our high level team goal
+    - [ ] Final MVP features we are aiming for.
 
 
 
