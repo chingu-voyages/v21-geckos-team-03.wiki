@@ -1,4 +1,4 @@
-Build the project with
+Pull down the current master branch and build the project with
 
 ```npm run build```
 
