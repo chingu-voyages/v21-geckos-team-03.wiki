@@ -1,6 +1,6 @@
 Pull down the current master branch and build the project with
 
-```npm run build```
+
 
 
 Then:
@@ -10,9 +10,13 @@ Then:
 
 1.) ```npm i -g firebase-tools```
 
-2.) ```firebase login``` ( login with firebase credentials )
+2.)  Pull down the current master branch
 
-3.) ```firebase init hosting```
+3.)  Build the project with ```npm run build``` 
+
+4.) ```firebase login``` ( login with firebase credentials )
+
+5.) ```firebase init hosting```
 
 #### Questions from terminal prompt to answer
 
@@ -22,8 +26,11 @@ Then:
 
 3.) overwrite index.html => no
 
+
 #### Everytime
 
-1.) ```firebase deploy```
+1.) ```npm run build``` 
 
-2.) answer questions again
+2.) ```firebase deploy```
+
+3.) answer questions again
